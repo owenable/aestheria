@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0f0f1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(124,110,167,0.2)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  
+  <rect width="300" height="300" fill="url(#bg)"/>
+  <rect width="300" height="300" fill="url(#glow)"/>
+  
+  <!-- Stylized flowers/stars pattern -->
+  <g opacity="0.3" transform="translate(150,150)">
+    <!-- Flower 1 -->
+    <g transform="translate(-50,-40) rotate(15)">
+      <ellipse rx="20" ry="8" fill="#c8c4bf" transform="rotate(0)"/>
+      <ellipse rx="20" ry="8" fill="#c8c4bf" transform="rotate(60)"/>
+      <ellipse rx="20" ry="8" fill="#c8c4bf" transform="rotate(120)"/>
+      <circle r="6" fill="#9b8ec4"/>
+    </g>
+    <!-- Flower 2 -->
+    <g transform="translate(60,30) rotate(-10) scale(0.7)">
+      <ellipse rx="20" ry="8" fill="#b8b4af" transform="rotate(0)"/>
+      <ellipse rx="20" ry="8" fill="#b8b4af" transform="rotate(72)"/>
+      <ellipse rx="20" ry="8" fill="#b8b4af" transform="rotate(144)"/>
+      <ellipse rx="20" ry="8" fill="#b8b4af" transform="rotate(216)"/>
+      <ellipse rx="20" ry="8" fill="#b8b4af" transform="rotate(288)"/>
+      <circle r="5" fill="#7c6ea7"/>
+    </g>
+    <!-- Flower 3 -->
+    <g transform="translate(-20,60) rotate(25) scale(0.5)">
+      <ellipse rx="20" ry="8" fill="#d4d0cb" transform="rotate(0)"/>
+      <ellipse rx="20" ry="8" fill="#d4d0cb" transform="rotate(45)"/>
+      <ellipse rx="20" ry="8" fill="#d4d0cb" transform="rotate(90)"/>
+      <ellipse rx="20" ry="8" fill="#d4d0cb" transform="rotate(135)"/>
+      <circle r="4" fill="#9b8ec4"/>
+    </g>
+  </g>
+  
+  <!-- Vine-like curves -->
+  <g stroke="#5c5b59" stroke-width="1" fill="none" opacity="0.3">
+    <path d="M50,300 C80,250 60,200 100,160 C130,130 90,100 120,60"/>
+    <path d="M250,0 C220,50 240,100 200,140 C170,170 210,200 180,240"/>
+  </g>
+  
+  <!-- Particles -->
+  <circle cx="80" cy="80" r="1" fill="#9b8ec4" opacity="0.5"/>
+  <circle cx="220" cy="120" r="1.5" fill="#7c6ea7" opacity="0.4"/>
+  <circle cx="130" cy="230" r="1" fill="#d4c8a0" opacity="0.5"/>
+  <circle cx="260" cy="260" r="1" fill="#9b8ec4" opacity="0.3"/>
+</svg>

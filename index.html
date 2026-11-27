@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aestheria — a Roblox community</title>
+    <link rel="icon" href="assets/angel-hero.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Eater&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-left">
+        <a href="#" class="nav-logo">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L2 8v12l12 6 12-6V8L14 2z" stroke="currentColor" stroke-width="1.5" fill="none" />
+            <path d="M14 8L8 11v6l6 3 6-3v-6l-6-3z" stroke="currentColor" stroke-width="1" fill="none" />
+          </svg>
+        </a>
+        <span class="nav-tag">DISCORD COMMUNITY</span>
+        <span class="nav-tag">ROBLOX MOSTLY, ANYTHING REALLY.</span>
+      </div>
+      <div class="nav-center">
+        <a href="#world" class="nav-link"><span class="nav-num">01</span> The World</a>
+        <a href="#collection" class="nav-link"><span class="nav-num">02</span> Collection</a>
+        <a href="#events" class="nav-link"
+          ><span class="nav-num">03</span> <span data-id="Acara">Events</span></a
+        >
+        <a href="#gallery" class="nav-link"
+          ><span class="nav-num">04</span> <span data-id="Galeri">Gallery</span></a
+        >
+        <a href="#faq" class="nav-link"><span class="nav-num">05</span> FAQ</a>
+      </div>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema terang/gelap">
+          <span class="toggle-light">LIGHT</span>
+          <span class="toggle-dark active">DARK</span>
+        </button>
+        <a href="https://discord.gg/aet" target="_blank" rel="noopener noreferrer" class="nav-spawn">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <circle cx="8" cy="8" r="3" />
+          </svg>
+          spawn here >>
+        </a>
+      </div>
+      <!-- Mobile menu toggle -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#world">The World</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+      <a href="#community">Community</a>
+      <button class="theme-toggle" id="themeToggleMobile">
+        <span class="toggle-light">LIGHT</span>
+        <span class="toggle-dark active">DARK</span>
+      </button>
+    </div>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-gradient"></div>
+
+      <!-- ANGELCORE label -->
+      <div class="hero-label-right">
+        <span>ANGELIC</span>
+        <span>AFTER THE BETRAYAL</span>
+        <br />
+        <span>VOL.02 / NO WINGS REQUIRED</span>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">aestheria</h1>
+
+        <div class="hero-grid">
+          <div class="hero-left" data-aos="fade-right">
+            <h2 class="hero-heading">AESTHERIA<br />SPAWN HERE.</h2>
+            <p class="hero-desc">
+              A Discord community. We play Roblox together, hop worlds, and stay in vc until way too late.
+              Everyone welcome.
+            </p>
+            <a href="https://discord.gg/aet" target="_blank" rel="noopener noreferrer" class="hero-cta">
+              <span>join to server</span>
+              <span class="cta-arrow">↗</span>
+            </a>
+
+            <p class="hero-note">Free to join. Just dive in.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom stats ticker -->
+      <div class="hero-ticker">
+        <div class="ticker-left">
+          <span>aestheria:// [angel activity/00]</span>
+        </div>
+        <div class="ticker-center">
+          <span>TBAOON / THE TRIUMPH OVER CHAOS</span>
+        </div>
+        <div class="ticker-right">
+          <span>TRANSFER ERROR [404]</span>
+        </div>
+      </div>
+
+      <!-- Bottom categories -->
+      <div class="hero-categories">
+        <div class="ticker-row">
+          <div class="category-item"><span class="cat-arrow">▸</span> GAME NIGHTS</div>
+          <div class="category-item">SIGNAL FOUND</div>
+          <div class="category-item">WORLD HOPPING</div>
+          <div class="category-item">PLAYING TOGETHER</div>
+          <div class="category-item">ARCHIVE</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>everyone welcome</span><span>✦</span><span>halos optional</span><span>✦</span
+        ><span>spawn here</span><span>✦</span><span>stay strange</span><span>✦</span><span>game nights</span
+        ><span>✦</span><span>world hopping</span><span>✦</span><span>late night vc</span><span>✦</span
+        ><span>no halo required</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about" id="about">
+      <div class="about-gradient-bg"></div>
+      <div class="about-content">
+        <div class="about-top">
+          <div class="about-album" data-aos="fade-right">
+            <div class="album-card">
+              <div class="album-label">ANGEL_STORY</div>
+              <div class="album-count">[ 42 ]</div>
+              <div class="album-image">
+                <img src="assets/story.jpg" alt="Album Art" />
+              </div>
+              <div class="album-footer">
+                <span>ANGEL_ARCHIVE / FRAGMENT #12</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text" data-aos="fade-up">
+            <h2 class="gothic-title">A place of our own</h2>
+            <h3 class="about-subtitle">We miss when the internet felt like somewhere to go.</h3>
+            <p class="about-desc">
+              So we made one. Aestheria is where we play together — Roblox mostly, anything we feel like. Game
+              nights, weird worlds, late night voice, and the real people behind the avatars. No feed, no
+              algorithm, just us.
+            </p>
+          </div>
+          <div class="about-tags" data-aos="fade-left">
+            <div class="tag-group">
+              <span class="tag-label">ANGELCORE / DARK ANGEL / AFTER DARK</span>
+            </div>
+            <div class="tag-box">
+              <div class="tag-box-label">AESTHERIA / SPAWN POINT</div>
+              <h4 class="tag-heading">Everyone welcome.<br />Halos optional.</h4>
+              <span class="tag-rule">[ NO HALO REQUIRED ]</span>
+            </div>
+            <a href="#manifesto" class="about-link">read our manifesto →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ROBLOX SECTION ===================== -->
+    <section class="roblox-section" id="world">
+      <div class="roblox-content">
+        <div class="roblox-header" data-aos="fade-up">
+          <span class="section-label">ROBLOX VISUAL DIARY / 03</span>
+          <h2 class="gothic-title large">Roblox, our way.</h2>
+          <div class="underline-accent"></div>
+        </div>
+        <div class="roblox-showcase" data-aos="zoom-in">
+          <div class="showcase-frame">
+            <img src="assets/butterfly.jpg" alt="Roblox World" />
+            <div class="showcase-overlay"></div>
+          </div>
+          <p class="showcase-caption">99 / IN OUR OWN WORLD, JUST BE YOURSELF</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMMUNITY SECTION ===================== -->
+    <section class="community" id="community">
+      <div class="community-content">
+        <!-- Tagline -->
+        <div class="community-tagline" data-aos="fade-up">
+          <h2 class="gothic-title medium">Where we spawn. Where we stay.</h2>
+          <p class="tagline-sub">Game nights, world hopping, cozy moments, and way too many screenshots.</p>
+        </div>
+
+        <!-- Features list -->
+        <div class="features-list">
+          <div class="feature-item" data-aos="fade-right" data-aos-delay="100">
+            <span class="feature-num">I</span>
+            <div class="feature-text">
+              <h3 class="gothic-title small">Our corner of Roblox.</h3>
+              <p>A little spot on the internet that actually feels like ours..</p>
+            </div>
+          </div>
+          <div class="feature-item" data-aos="fade-right" data-aos-delay="200">
+            <span class="feature-num">II</span>
+            <div class="feature-text">
+              <h3 class="gothic-title small">Always someone around.</h3>
+              <p>We play together most nights — Roblox mostly, anything else when we feel like it.</p>
+            </div>
+          </div>
+          <div class="feature-item" data-aos="fade-right" data-aos-delay="300">
+            <span class="feature-num">III</span>
+            <div class="feature-text">
+              <h3 class="gothic-title small">Made for the group photo.</h3>
+              <p>Group photos, random chaos, and moments from our shared worlds.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Find your people CTA -->
+        <div class="find-people" data-aos="fade-up">
+          <span class="find-meta">1758: STORIES IN A NEW ERA</span>
+          <a href="https://discord.gg/aet" target="_blank" rel="noopener noreferrer" class="find-cta">
+            <span>✦</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+              />
+            </svg>
+            <span class="gothic-title tiny">Find your people</span>
+            <span>✦</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT WE ARE SECTION ===================== -->
+    <section class="what-we-are" id="collection">
+      <div class="what-content">
+        <div class="what-grid">
+          <div class="what-left" data-aos="fade-right">
+            <span class="section-label">HOUSE RULES / 04</span>
+            <h2 class="gothic-title large">What we are</h2>
+
+            <p class="what-desc">
+              Aestheria is a Discord community built around Roblox — but the door is open to anything we feel
+              like playing. The angelcore look is the theme, not a dress code, and nobody has to know anyone
+              on the way in.
+            </p>
+            <p class="what-desc">
+              Three rules keep it a place worth staying in: be decent to people, keep the weird and the late
+              hours, and look out for each other. That is the whole shape of it.
+            </p>
+          </div>
+          <div class="what-right" data-aos="fade-left">
+            <!-- Discord Widget -->
+            <div class="discord-widget">
+              <div class="discord-header">
+                <svg width="28" height="20" viewBox="0 0 28 20" fill="white">
+                  <path
+                    d="M23.7 1.7A23 23 0 0017.5.2a.1.1 0 00-.1 0 16 16 0 00-.7 1.5 21.3 21.3 0 00-6.4 0A15 15 0 009.6.2a.1.1 0 00-.1 0A23 23 0 003.3 1.7a.1.1 0 000 0C.5 6.5-.3 11.2.1 15.8a.1.1 0 000 0 23.2 23.2 0 007 3.5.1.1 0 00.1 0 16 16 0 001.4-2.3.1.1 0 000-.1 15 15 0 01-2.4-1.1.1.1 0 010-0.2l.5-.4a.1.1 0 01.1 0 16.6 16.6 0 0014.1 0 .1.1 0 01.1 0l.5.4a.1.1 0 010 .2 15 15 0 01-2.4 1.1.1.1 0 000 .1 16 16 0 001.4 2.3.1.1 0 00.1 0 23.1 23.1 0 007-3.5.1.1 0 000 0c.5-5.3-.8-9.9-3.6-14a.1.1 0 000 0zM9.3 13c-1.2 0-2.2-1.1-2.2-2.5S8 8 9.3 8s2.3 1.1 2.2 2.5S10.6 13 9.3 13zm8.2 0c-1.2 0-2.2-1.1-2.2-2.5S16.2 8 17.5 8s2.3 1.1 2.2 2.5-1 2.5-2.2 2.5z"
+                  />
+                </svg>
+                <span class="discord-title">Discord</span>
+                <span class="discord-members" id="discordMemberCount">
+                  <span class="green-dot"></span>
+                  132 Members Online
+                </span>
+              </div>
+              <div class="discord-body">
+                <div class="discord-channel">
+                  <span class="channel-icon">🔊</span>
+                  <span>custom voice</span>
+                </div>
+                <div class="discord-room">
+                  <div class="room-name">AFK ROOM 1</div>
+                  <div class="room-users">
+                    <span class="user-status online"></span>
+                    <span>🤖 24/7 Sh AFK BOT</span>
+                  </div>
+                </div>
+                <div class="discord-room">
+                  <div class="room-name">AFK ROOM 2</div>
+                  <div class="room-users">
+                    <span class="user-status idle"></span>
+                    <span>🤖 24/7 Sh AFK BOT</span>
+                  </div>
+                </div>
+                <div class="discord-room">
+                  <div class="room-name">AFK ROOM 3</div>
+                  <div class="room-users">
+                    <span class="user-status online"></span>
+                    <span>🤖 24/7 Sh AFK BOT</span>
+                  </div>
+                </div>
+                <div class="discord-room">
+                  <div class="room-name faded">online to sleep...</div>
+                </div>
+                <div class="discord-footer-text">Hangout with people who get it</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rules -->
+        <div class="rules-grid" id="manifesto" data-aos="fade-up">
+          <div class="rule-card">
+            <h3 class="gothic-title small">Be decent</h3>
+            <p>No harassment, slurs, or hate. Disagree with the idea, not the person.</p>
+          </div>
+          <div class="rule-card">
+            <h3 class="gothic-title small">Ask before you share</h3>
+            <p>No personal details or private conversations posted for anyone else.</p>
+          </div>
+          <div class="rule-card">
+            <h3 class="gothic-title small">Keep it welcoming</h3>
+            <p>No gatekeeping over avatars, skill, or which games you play. New people are the point.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EVENTS ===================== -->
+    <section class="xsec" id="events">
+      <div class="xwrap">
+        <div class="stats" data-aos="fade-up">
+          <div class="stat">
+            <b data-n="132" data-live>0</b><span data-id="Anggota online">members online</span>
+          </div>
+          <div class="stat"><b data-n="1574">0</b><span data-id="Malaikat tercatat">angels logged</span></div>
+          <div class="stat"><b data-n="3">0</b><span data-id="Aturan rumah">house rules</span></div>
+          <div class="stat"><b data-n="3">0</b><span data-id="Ruang AFK">afk rooms</span></div>
+        </div>
+        <span class="section-label">WEEKLY RITUALS / 05</span>
+        <h2 class="gothic-title large" data-id="Ritual kami.">Our rituals.</h2>
+        <div class="underline-accent"></div>
+        <!-- Jadwal event -->
+        <div class="events" data-aos="fade-up">
+          <div class="ev">
+            <small>FRI</small>
+            <h3 data-id="Malam Game">Game Night</h3>
+            <p data-id="Satu game, semua ikut. Pemula juga boleh, yang penting datang.">
+              One game, everyone joins. Beginners welcome, just show up.
+            </p>
+            <span class="time">20:00 WIB</span>
+          </div>
+          <div class="ev">
+            <small>SAT</small>
+            <h3 data-id="Lompat Dunia">World Hopping</h3>
+            <p data-id="Keliling dunia Roblox yang aneh dan cantik, ganti map tiap 20 menit.">
+              Wandering through strange and pretty Roblox worlds, new map every 20 minutes.
+            </p>
+            <span class="time">19:00 WIB</span>
+          </div>
+          <div class="ev">
+            <small>SUN</small>
+            <h3 data-id="Minggu Screenshot">Screenshot Sunday</h3>
+            <p data-id="Bagikan foto grup dan momen terbaik minggu ini.">
+              Share the group photos and best moments of the week.
+            </p>
+            <span class="time" data-id="Sepanjang hari">All day</span>
+          </div>
+          <div class="ev">
+            <small>EVERY NIGHT</small>
+            <h3 data-id="VC Larut Malam">Late Night VC</h3>
+            <p data-id="Tidak ada agenda. Cuma ngobrol sampai lupa waktu.">
+              No agenda. Just talking until we forget the time.
+            </p>
+            <span class="time" data-id="Buka terus">Always open</span>
+          </div>
+        </div>
+        <div class="countdown" id="countdown" data-aos="zoom-in">
+          <span class="cd-label" data-id="Game night berikutnya dalam">next game night in</span>
+          <div><b>00</b><span data-id="hari">days</span></div>
+          <div><b>00</b><span data-id="jam">hours</span></div>
+          <div><b>00</b><span data-id="menit">min</span></div>
+          <div><b>00</b><span data-id="detik">sec</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="xsec alt" id="gallery">
+      <div class="xwrap">
+        <span class="section-label">ANGEL ARCHIVE / 06</span>
+        <h2 class="gothic-title large" data-id="Arsip malaikat.">Angel archive.</h2>
+        <div class="underline-accent"></div>
+        <div class="gallery" data-aos="fade-up">
+          <figure data-full="assets/doves.jpg">
+            <img src="assets/doves.jpg" alt="Three blurred white doves in the dark" loading="lazy" />
+            <figcaption>FRAGMENT #01 / DOVES</figcaption>
+          </figure>
+          <figure class="quote">
+            <p data-id="Semua boleh masuk. Halo tidak wajib.">Everyone welcome. Halos optional.</p>
+          </figure>
+          <figure data-full="assets/butterfly.jpg">
+            <img src="assets/butterfly.jpg" alt="White ink butterfly with handwritten text" loading="lazy" />
+            <figcaption>FRAGMENT #02 / BUTTERFLY</figcaption>
+          </figure>
+          <figure data-full="assets/story.jpg">
+            <img src="assets/story.jpg" alt="Angel story" loading="lazy" />
+            <figcaption>FRAGMENT #12 / ANGEL STORY</figcaption>
+          </figure>
+          <figure class="quote">
+            <p data-id="Tidak ada feed. Tidak ada algoritma. Cuma kita.">No feed. No algorithm. Just us.</p>
+          </figure>
+          <figure data-full="assets/hero-bg.jpg">
+            <img src="assets/hero-bg.jpg" alt="Hero background" loading="lazy" />
+            <figcaption>FRAGMENT #03 / SIGNAL</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="xsec" id="faq">
+      <div class="xwrap">
+        <span class="section-label">QUESTIONS / 07</span>
+        <h2 class="gothic-title large">FAQ</h2>
+        <div class="underline-accent"></div>
+        <div class="faq" data-aos="fade-up">
+          <details>
+            <summary data-id="Siapa yang boleh join?">Who can join?</summary>
+            <p data-id="Siapa saja. Tidak perlu kenal siapa pun, dan tidak perlu jago main Roblox.">
+              Anyone. You do not need to know anyone, and you do not need to be good at Roblox.
+            </p>
+          </details>
+          <details>
+            <summary data-id="Apa wajib pakai tema angelcore?">Do I have to dress angelcore?</summary>
+            <p data-id="Tidak. Angelcore hanya tema server, bukan dress code. Halo itu opsional.">
+              No. Angelcore is the theme, not a dress code. Halos are optional.
+            </p>
+          </details>
+          <details>
+            <summary data-id="Main game apa saja?">What games do you play?</summary>
+            <p data-id="Roblox paling sering, tapi kami main apa saja yang lagi seru.">
+              Roblox mostly, but anything we feel like playing.
+            </p>
+          </details>
+          <details>
+            <summary data-id="Gratis nggak?">Is it free?</summary>
+            <p data-id="Gratis. Tinggal klik spawn here dan masuk.">Free. Just hit spawn here and dive in.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER CTA ===================== -->
+    <section class="footer-cta">
+      <div class="footer-cta-content" data-aos="zoom-in">
+        <span class="footer-timestamp">27/09/01</span>
+        <h2 class="gothic-title xl">Stay strange. Stay awhile.</h2>
+        <div class="footer-info">
+          <p>© AESTHERIA 2026 / NOT AFFILIATED WITH ROBLOX OR DISCORD.</p>
+          <div class="footer-badges">
+            <span class="badge">NO HALO REQUIRED</span>
+            <span class="badge">EST. AFTER DARK</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <div class="footer-content">
+        <a href="https://discord.gg/aet" target="_blank" rel="noopener noreferrer" class="footer-link"
+          >join the server ↗</a
+        >
+        <div class="footer-links-right">
+          <a href="#collection">house rules</a>
+          <a href="https://discord.gg/aet" target="_blank" rel="noopener noreferrer">say hi! →</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Kembali ke atas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <div class="progress" id="progress"></div>
+    <div class="boot" id="boot">
+      <span>aestheria:// spawning...</span>
+      <div class="boot-bar"><i></i></div>
+    </div>
+    <div class="lightbox" id="lightbox"><img src="" alt="" /></div>
+    <div class="dock">
+      <button class="dot" data-c="purple" aria-label="lavender"></button
+      ><button class="dot" data-c="pink" aria-label="rose"></button
+      ><button class="dot" data-c="blue" aria-label="sky"></button
+      ><button class="dot" data-c="gold" aria-label="gold"></button><i></i
+      ><button class="lang" data-l="en">EN</button><button class="lang" data-l="id">ID</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
